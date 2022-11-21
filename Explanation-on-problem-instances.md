@@ -25,11 +25,11 @@ The repository contains two folders: `small_instances` with 8 small, synthetic i
 The instances are used in a MIP and CP model coded in the IBM ILOG CPLEX Optmization Studio Version 20.1.0.0.
 The Excel contains Defined Named Groups (found in Name Manager), and can be used to import data to CPLEX.
 
-This can be done in the data (.dat) file as follows:
+Using IBM ILOG CPLEX Optimization Studio, this can be done in the data (.dat) file as follows:
 
 ![](https://github.com/paatrickd/Lithography_scheduling_problem_instances/blob/main/Images/DataFileSnippet.JPG)
 
-And in the model (.mod) file as follows:
+and in the model (.mod) file as follows:
 
 ![](https://github.com/paatrickd/Lithography_scheduling_problem_instances/blob/main/Images/ModelFileSnippet.JPG)
 
