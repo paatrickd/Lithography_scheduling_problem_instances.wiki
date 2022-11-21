@@ -27,11 +27,11 @@ The Excel contains Defined Named Groups (found in Name Manager), and can be used
 
 This can be done in the data (.dat) file as follows:
 
-
+![](https://github.com/paatrickd/Lithography_scheduling_problem_instances/blob/main/Images/DataFileSnippet.JPG)
 
 And in the model (.mod) file as follows:
 
-
+![](https://github.com/paatrickd/Lithography_scheduling_problem_instances/blob/main/Images/ModelFileSnippet.JPG)
 
 
 
